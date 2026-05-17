@@ -1,0 +1,197 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+/* Global */
+body { background: #f4f4f4; }
+
+/* Login Page */
+.login-body {
+    background: linear-gradient(to bottom, #1e8728, #3fb036);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-logo {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: white;
+    font-size: 36px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    letter-spacing: -1px;
+}
+.login-logo span {
+    color: #ff8c00;
+    font-size: 14px;
+    font-weight: 700;
+    margin-left: 5px;
+    letter-spacing: 0;
+    margin-top: 8px;
+}
+
+.login-title {
+    color: white;
+    text-align: center;
+    font-size: 26px;
+    font-weight: 800;
+    margin-bottom: 25px;
+    line-height: 1.2;
+}
+
+.login-avatar {
+    width: 160px;
+    height: 160px;
+    background: linear-gradient(to bottom, rgba(255,255,255,0.4), rgba(255,255,255,0.1));
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.login-avatar img { width: 120px; }
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 320px;
+}
+
+.login-form input {
+    background: transparent;
+    border: 1px solid white;
+    border-radius: 25px;
+    padding: 12px 20px;
+    color: white;
+    text-align: center;
+    outline: none;
+    font-size: 14px;
+}
+.login-form input::placeholder { color: white; opacity: 1; }
+
+.login-btn {
+    background: #3b6b52;
+    color: white;
+    border: 1px solid white;
+    border-radius: 25px;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* Dashboard Layout */
+.dashboard-body { display: flex; min-height: 100vh; }
+
+.sidebar {
+    width: 250px;
+    background: linear-gradient(to bottom, #1e8728, #3fb036);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.sidebar-logo {
+    font-size: 40px;
+    font-weight: 900;
+    letter-spacing: -2px;
+    line-height: 1;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: flex-start;
+}
+.sidebar-logo span {
+    color: #ff8c00;
+    font-size: 14px;
+    font-weight: 700;
+    margin-left: 5px;
+    letter-spacing: 0;
+    margin-top: 20px;
+}
+
+.sidebar-desc {
+    font-size: 11px;
+    text-align: center;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.sidebar-menu { list-style: none; flex: 1; margin-left: 10px; }
+.sidebar-menu li { margin-bottom: 20px; }
+.sidebar-menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 16px;
+    display: block;
+}
+
+.logout-btn {
+    background: #bacfc0;
+    color: #003366;
+    text-decoration: none;
+    text-align: center;
+    padding: 10px;
+    border-radius: 25px;
+    font-weight: 800;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/* Main Content */
+.content { flex: 1; padding: 20px 30px; position: relative; background-color: #f7f7f7;}
+
+.content-header { font-size: 14px; font-weight: 800; margin-bottom: 40px; color: #000; }
+.content-title { text-align: center; font-size: 16px; font-weight: 800; color: #000; text-transform: uppercase; }
+.title-divider { border-bottom: 2px solid black; margin-top: 5px; margin-bottom: 20px; }
+
+.form-group { margin-bottom: 12px; }
+.form-group label {
+    display: block;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 4px;
+    color: #444;
+}
+.form-group input, .form-group textarea {
+    width: 100%;
+    border: 1px solid black;
+    padding: 8px 10px;
+    font-size: 12px;
+    outline: none;
+    background: white;
+}
+.form-group input::placeholder { color: #999; }
+.form-group textarea { height: 90px; resize: none; }
+
+.cari-btn {
+    background: linear-gradient(to bottom, #43c63d, #1e8728);
+    color: white;
+    border: none;
+    border-radius: 15px;
+    padding: 6px 30px;
+    font-size: 20px;
+    font-weight: 800;
+    display: block;
+    margin: 15px auto;
+    cursor: pointer;
+}
+
+.watermark {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    color: #e6e6e6;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+}
